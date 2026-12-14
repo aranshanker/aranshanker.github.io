@@ -74,6 +74,12 @@ section {
     margin-top: 20px;
 }
 
+.project-subtitle {
+    font-size: 0.9rem;
+    color: #777777;
+    margin-bottom: 16px;
+}
+
 .button {
     display: inline-block;
 
@@ -115,7 +121,7 @@ section {
 }
 
 .summary-image {
-    max-width: 250px;
+    max-width: 350px;
 }
 
 a {
